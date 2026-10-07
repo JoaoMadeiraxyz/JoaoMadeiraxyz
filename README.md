@@ -7,6 +7,9 @@ I work on designing and building reliable, scalable systems, with a strong focus
 - Java
 - Go
 - TypeScript
+- Rust
+- Docker
+- Kubernetes
 ---
 
-I am always open to collaborating on meaningful projects and contributing to well-engineered solutions.
+I am always open to collaborating.
