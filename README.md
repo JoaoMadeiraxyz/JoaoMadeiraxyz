@@ -1,4 +1,4 @@
-Fullstack Software Engineer at [Z-API](https://www.z-api.io).
+Backend Software Engineer at [Z-API](https://www.z-api.io).
 
 I work on designing and building reliable, scalable systems, with a strong focus on backend architecture and distributed services. I value clean code, performance, and pragmatic solutions to complex problems.
 
